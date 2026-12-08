@@ -5,5 +5,5 @@ allowBuilds:
 
 # Keep Vite+ consumers on the matching core and bundled Vitest releases.
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@8.3.8000
+  vite@*: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vitest@*: 5.1.1
