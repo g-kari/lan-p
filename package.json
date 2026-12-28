@@ -24,7 +24,7 @@
     "typescript": "7.1.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
     "vite-plus": "1.12.0",
-    "wrangler": "4.176.0"
+    "wrangler": "4.177.0"
   },
   "packageManager": "pnpm@12.29.0"
 }
